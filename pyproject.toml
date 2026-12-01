@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flowpatch"
+version = "0.0.1"
+description = "Numerical references for an offline CPU fluid solver"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+flowpatch = "flowpatch.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["flowpatch*"]
